@@ -2,11 +2,6 @@ const email = document.querySelector('input[type="email"]');
 const password = document.querySelector('input[type="password"]');
 const button = document.querySelector('button');
 
-const user = {
-    email: 'admin@email.com',
-    password: 123456
-}
-
 button.addEventListener('click', (event) => {
     event.preventDefault();
 
@@ -19,8 +14,8 @@ button.addEventListener('click', (event) => {
     ) return alert('Preencha todos os campos.');
 
     if (
-        emailValue !== user.email ||
-        Number(passwordValue) !== user.password
+        emailValue !== sessionStorage.getItem('email') ||
+        passwordValue !== sessionStorage.getItem('password')
     ) return alert('E-mail ou senha incorreto(a).');
 
     alert('Acesso permitido.');
