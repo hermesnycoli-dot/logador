@@ -20,5 +20,5 @@ button.addEventListener('click', (event) => {
 
     alert('Acesso permitido.');
 
-    window.location.href = 'https://google.com/search?q=67';
+    window.location.href = './home.html';
 });
